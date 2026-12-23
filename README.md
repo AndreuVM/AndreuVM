@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Andreu 👋
 
-<!--
-**AndreuVM/AndreuVM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Backend & AI Systems Developer** based in Palma de Mallorca, Spain. I build tools that make AI coding agents work together without stepping on each other.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[MarQ PM](https://marqpm.com)** — project management for AI coding agents: shared Kanban, task claims and leases, and MCP coordination so parallel agents don't overwrite each other's work.
+- **[praxeon](https://github.com/AndreuVM/praxeon)** — runtime supervision for autonomous AI agents: policy checks and human approval before commands touch the system.
+- **[MarQit](https://github.com/AndreuVM/MarQit)** — the public MCP connector for MarQ PM, with OAuth and docs in English and Spanish.
+
+## Stack
+
+Python · Java · TypeScript · Node.js · Go · Docker · LLMs · MCP
+
+## Currently
+
+Studying DAM (multiplatform app development) and shipping MarQ PM in public. Open to junior backend / AI roles in Palma or remote.
+
+📫 Reach me on [LinkedIn](https://linkedin.com/in/andreuvm) or through [marqpm.com](https://marqpm.com).
